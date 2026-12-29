@@ -12,7 +12,7 @@ Spotify's ad track IDs always start with `spotify:ad:`. The script polls Spotify
 2. Relaunches it
 3. Resumes playback
 
-Typical skip time: ~A few seconds
+Typical skip time: Around 2 seconds max
 
 ## Requirements
 
@@ -46,8 +46,9 @@ On first run, macOS may ask for permission to control Spotify — click Allow.
 
 - This tool automates what you'd do manually (quitting and reopening Spotify to skip ads)
 - It does not modify any Spotify files
-- Skipping ads likely goes against Spotify's Terms of Use, so use it at your own risk
+- Skipping ads probably goes against Spotify's Terms of Use, so use it at your own risk (I've been using this for 1.5 years and haven't gotten banned)
 - Consider supporting artists by upgrading to Spotify Premium
 - Do NOT use Spotify in Split Screen for this program to work
+- When Spotify reopens, it will go above any applications you are using. Just switch back to your app.
 
 Made by nedathar
